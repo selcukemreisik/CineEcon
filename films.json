@@ -1,0 +1,242 @@
+[
+  {
+    "id": "FI001",
+    "title": "Ferris Bueller’s Day Off",
+    "year": 1986,
+    "week": 1,
+    "concept": "CE0003",
+    "cue": [
+      "Açılışta Ferris’in okula gitmeme kararından günün planını düşünmeye geçtiği ana kadar.",
+      "Use the opening decision to skip school. Pause before the day’s adventures."
+    ],
+    "question": [
+      "Okulun ve evde çalışmanın faydalarını toplamak niçin hatalı olur?",
+      "Why would adding the benefits of school and studying at home be wrong?"
+    ],
+    "guide": [
+      "Yalnızca en değerli uygulanabilir seçenek sayılır. Ferris’in sıralamasını izleyici bilemez.",
+      "Count only the best feasible alternative. The viewer cannot know his ranking."
+    ],
+    "source": "https://econ.video/2023/09/26/ferris-buellers-day-off/"
+  },
+  {
+    "id": "FI002",
+    "title": "The Bourne Identity",
+    "year": 2002,
+    "week": 2,
+    "concept": "CE0381",
+    "cue": [
+      "Bourne yolculuk istediğinde başlayın. Para teklifini duyunca durun.",
+      "Start at the request for a ride and stop at the cash offer."
+    ],
+    "question": [
+      "Para yoksa sürücünün ne istemesi gerekir?",
+      "Without cash, what would the driver have to want?"
+    ],
+    "guide": [
+      "Sürücü, yolcunun sunabileceği bir şeyi istemelidir. Para karşılığı hizmet doğrudan takas sayılmaz.",
+      "The driver must want something the passenger can offer. A cash fare is not direct barter."
+    ],
+    "source": "https://econ.video/2017/10/09/the-bourne-identity-i-need-a-ride/"
+  },
+  {
+    "id": "FI003",
+    "title": "North by Northwest",
+    "year": 1959,
+    "week": 3,
+    "concept": "CE1114",
+    "cue": [
+      "Müzayedede Thornhill’in çıkış yolunu aramasından düzeni bozan tekliflerine kadar.",
+      "Follow Thornhill looking for a way out of the auction until he disrupts bidding."
+    ],
+    "question": [
+      "Bu tekliflerden talep eğrisi tahmin edilebilir mi?",
+      "Can these bids identify demand?"
+    ],
+    "guide": [
+      "Kaçış amacı teklifleri çarpıtır. Sayısal görev için bağımsız ödeme isteği verileri kullanın.",
+      "An escape motive distorts bids. Use independent willingness-to-pay data for the exercise."
+    ],
+    "source": "https://americanfilm.afi.com/issue/2012/7/conservatory"
+  },
+  {
+    "id": "FI004",
+    "title": "Robin Hood",
+    "year": 1973,
+    "week": 4,
+    "concept": "CE1849",
+    "cue": [
+      "Prens John’un topladığı vergilere sevindiği bölümde Hiss’in yoksullar hakkındaki yorumunda durun.",
+      "Stop as Hiss comments on the poor while Prince John admires tax receipts."
+    ],
+    "question": [
+      "Tahsilatı görmek birim verginin yükünü gösterir mi?",
+      "Does observing collection identify unit tax incidence?"
+    ],
+    "guide": [
+      "Sahne piyasa fiyatlarını vermiyor. Satış vergisi uygulaması ayrı bir varsayımsal vakadır.",
+      "No market prices are shown. A sales tax is a separate hypothetical case."
+    ],
+    "source": "https://clip.cafe/robin-hood-1973/taxes-taxes/"
+  },
+  {
+    "id": "FI005",
+    "title": "The Hunger Games",
+    "year": 2012,
+    "week": 5,
+    "concept": "CE0898",
+    "cue": [
+      "Katniss ile Gale’in kura üzerine konuşmasında Gale’in adının kaç defa yazıldığını açıkladığı anda durun.",
+      "Pause when Gale tells Katniss how many entries he has in the draw."
+    ],
+    "question": [
+      "42 kayıt seçilme olasılığını bulmaya yeter mi?",
+      "Are 42 entries enough to calculate selection probability?"
+    ],
+    "guide": [
+      "Tek eşit olasılıklı çekilişte ilgili havuzda N kayıt varsa olasılık 42/N. Payda bilinmiyor. Zorlayıcı koşulları gönüllü bahisle karıştırmayın.",
+      "For one uniform draw from N eligible entries the chance is 42/N. N is unknown. Coercion matters here."
+    ],
+    "source": "https://clip.cafe/the-hunger-games-2012/how-many-times-is-your-name-in-todayforty-twoguess-the-odds-arent-exactly-in-my-favor/"
+  },
+  {
+    "id": "FI006",
+    "title": "Office Space",
+    "year": 1999,
+    "week": 6,
+    "concept": "CE1671",
+    "cue": [
+      "Peter’ın danışmanlarla görüşmesinde çalışma gayretini anlattığı kısımdan işten çıkarılma korkusuna kadar.",
+      "Use Peter’s interview with the consultants. Pause after he describes fear of dismissal."
+    ],
+    "question": [
+      "Yalnızca tamamlanan dosya sayısı ödüllendirilse ne değişir?",
+      "What might change if only completed files earn bonuses?"
+    ],
+    "guide": [
+      "Hız artarken denetimsiz kalite düşebilir. Görüşme tek bir çalışanın beyanıdır.",
+      "Speed could rise at the expense of unmeasured quality. One employee’s report cannot establish the effect."
+    ],
+    "source": "https://econ.video/2018/03/15/office-space-incentives-efficiency-wages/"
+  },
+  {
+    "id": "FI007",
+    "title": "The Grapes of Wrath",
+    "year": 1940,
+    "week": 8,
+    "concept": "CE0438",
+    "cue": [
+      "Şeftali toplama işi için çiftliğin girişinde başlayan konuşmayı geçiş iznine kadar izleyin.",
+      "At the ranch entrance, follow the exchange about peach picking until the family is allowed through."
+    ],
+    "question": [
+      "İş bulmak geçinebilme gücünü ölçmeye yeter mi?",
+      "Does finding work establish purchasing power?"
+    ],
+    "guide": [
+      "Birim ücret, toplanan miktar, süre ve yerel fiyatlar gerekir. Bordro alıştırması kurgusaldır.",
+      "We need the piece rate, output, hours and local prices. The payroll exercise is fictional."
+    ],
+    "source": "https://clip.cafe/the-grapes-of-wrath-1940/blowlng-whistle/"
+  },
+  {
+    "id": "FI008",
+    "title": "Adventureland",
+    "year": 2009,
+    "week": 9,
+    "concept": "CE1398",
+    "cue": [
+      "Ailenin geziyi finanse edemeyeceğini açıkladığı konuşmada yaz işi gereksinimi ortaya çıktığında durun.",
+      "Pause when the family funding discussion establishes the need for a summer job."
+    ],
+    "question": [
+      "Gelire ihtiyaç duymak iş aradığını kanıtlar mı?",
+      "Does needing income establish active search?"
+    ],
+    "guide": [
+      "Başvuru, işe başlayabilme ve çalışıp çalışmama ayrıca gözlenmeli.",
+      "Check applications, availability and current employment separately."
+    ],
+    "source": "https://econ.video/2023/09/26/adventureland-summer-jobs/"
+  },
+  {
+    "id": "FI009",
+    "title": "Battle of the Sexes",
+    "year": 2017,
+    "week": 10,
+    "concept": "CE0660",
+    "cue": [
+      "Ödül farkına itirazdan erkek oyuncuları çekme gerekçesinin sunulmasına kadar.",
+      "Follow the prize dispute through the argument about attracting male players."
+    ],
+    "question": [
+      "Ödül farkına getirilen iki açıklamayı hangi veri ayırır?",
+      "What evidence could distinguish explanations of unequal prizes?"
+    ],
+    "guide": [
+      "Katılım için gereken minimum bedeller ve karşılaştırılabilir gelir katkıları incelenmeli. Tek bir fark nedensellik göstermez.",
+      "Compare minimum payments needed for participation and comparable revenue contributions. A gap alone cannot identify a cause."
+    ],
+    "source": "https://econ.video/2018/03/10/battle-of-the-sexes-the-press-release/"
+  },
+  {
+    "id": "FI010",
+    "title": "Jeanne Dielman, 23, quai du Commerce, 1080 Bruxelles",
+    "year": 1975,
+    "week": 11,
+    "concept": "CE1763",
+    "cue": [
+      "Mutfakta patates soyma eyleminin başlangıcıyla bitişi arasındaki zamanı ölçün.",
+      "Time the potato peeling in the kitchen from the start to the end of the task."
+    ],
+    "question": [
+      "Bu işi satın alma bedeli ile vazgeçilen kazanç aynı mı?",
+      "Is the cost of hiring help equal to forgone earnings?"
+    ],
+    "guide": [
+      "İki farklı değerleme yöntemi vardır. Bir sahneyi bütün günün zaman bütçesine genellemeyin.",
+      "These are alternative valuations. One task cannot represent the entire day."
+    ],
+    "source": "https://www.criterion.com/current/posts/1215-a-matter-of-time-jeanne-dielman-23-quai-du-commerce-1080-bruxelles"
+  },
+  {
+    "id": "FI011",
+    "title": "American Factory",
+    "year": 2019,
+    "week": 12,
+    "concept": "CE0589",
+    "cue": [
+      "Eski GM fabrikasının yeni cam üretimine geçişini tanıtan açılış bölümünde durun.",
+      "Pause as the opening establishes glass production at the former GM plant."
+    ],
+    "question": [
+      "Çinli bir firmanın Ohio’da ürettiği cam ABD için ithalat mıdır?",
+      "Is glass made in Ohio by a Chinese firm a US import?"
+    ],
+    "guide": [
+      "Yerli üretim ile yabancı mülkiyeti ayırın. İthalat karşılaştırması için sınır ötesi alım senaryosu kurun.",
+      "Distinguish domestic production from foreign ownership. Construct a cross-border purchase for the import comparison."
+    ],
+    "source": "https://isthmus.com/arts/movies/american-factory-gm-dayton-ohio-fuyao-group/"
+  },
+  {
+    "id": "FI012",
+    "title": "La La Land",
+    "year": 2016,
+    "week": 13,
+    "concept": "CE2477",
+    "cue": [
+      "Açılıştaki otoyol kuyruğunu araçlar durduğunda dondurun. Dans bölümüne geçmek gerekmez.",
+      "Freeze the opening freeway queue when traffic is stationary, before the dance."
+    ],
+    "question": [
+      "Bir ek aracın başkalarına yüklediği gecikme nasıl ölçülür?",
+      "How could we measure delay imposed on others by one more car?"
+    ],
+    "guide": [
+      "Aynı trafiği o araç varken ve yokken karşılaştırın. Görüntü tek başına marjinal etkiyi vermez.",
+      "Compare the same traffic with and without that car. The image cannot identify its marginal effect."
+    ],
+    "source": "https://www.latimes.com/entertainment/movies/moviesnow/la-et-mn-la-la-land-panel-20161211-story.html"
+  }
+]

@@ -1,0 +1,513 @@
+[
+  {
+    "week": 1,
+    "title": [
+      "Bir akşamın maliyeti nedir?",
+      "What does an evening cost?"
+    ],
+    "outcome": [
+      "Üç uygulanabilir seçenekten vazgeçilen en iyi alternatifi belirler.",
+      "Identify the best forgone option among three feasible choices."
+    ],
+    "concepts": [
+      {
+        "id": "CE0003",
+        "name": [
+          "Fırsat maliyeti",
+          "Opportunity cost"
+        ],
+        "jel": "D01"
+      }
+    ],
+    "songs": []
+  },
+  {
+    "week": 2,
+    "title": [
+      "Takas neden aksar?",
+      "Why does barter stall?"
+    ],
+    "outcome": [
+      "Üç tarafın tercihlerini çizerek doğrudan ve dolaylı değişimi ayırır.",
+      "Map three traders’ preferences and distinguish direct from indirect exchange."
+    ],
+    "concepts": [
+      {
+        "id": "CE0381",
+        "name": [
+          "Takas",
+          "Barter"
+        ],
+        "jel": "E42"
+      }
+    ],
+    "songs": [
+      {
+        "id": "MU058",
+        "song": "Will Swap",
+        "artist": "Citizen Fish",
+        "concept": "CE0381"
+      }
+    ]
+  },
+  {
+    "week": 3,
+    "title": [
+      "Bir teklif piyasa fiyatını belirler mi?",
+      "Does one bid set a market price?"
+    ],
+    "outcome": [
+      "Tekliflerden talep çizelgesi üretir ve sabit arzda denge aralığını bulur.",
+      "Build a demand schedule from bids and identify a clearing price range with fixed supply."
+    ],
+    "concepts": [
+      {
+        "id": "CE1114",
+        "name": [
+          "Açık artırma",
+          "Auction"
+        ],
+        "jel": "D44"
+      },
+      {
+        "id": "CE0546",
+        "name": [
+          "Talep",
+          "Demand"
+        ],
+        "jel": "D11"
+      },
+      {
+        "id": "CE0547",
+        "name": [
+          "Arz",
+          "Supply"
+        ],
+        "jel": "D21"
+      }
+    ],
+    "songs": [
+      {
+        "id": "MU080",
+        "song": "Ebay",
+        "artist": "Weird Al Yankovic",
+        "concept": "CE1114"
+      }
+    ]
+  },
+  {
+    "week": 4,
+    "title": [
+      "Vergiyi kim taşır?",
+      "Who bears a tax?"
+    ],
+    "outcome": [
+      "Alıcı ve satıcı fiyatlarındaki değişimlerden birim verginin paylarını hesaplar.",
+      "Calculate each side’s share of a unit tax from buyer and seller prices."
+    ],
+    "concepts": [
+      {
+        "id": "CE1849",
+        "name": [
+          "Vergi",
+          "Tax"
+        ],
+        "jel": "H20"
+      },
+      {
+        "id": "CE0090",
+        "name": [
+          "Esneklik",
+          "Elasticity"
+        ],
+        "jel": "D01"
+      }
+    ],
+    "songs": [
+      {
+        "id": "MU020",
+        "song": "Taxman",
+        "artist": "Beatles",
+        "concept": "CE1849"
+      }
+    ]
+  },
+  {
+    "week": 5,
+    "title": [
+      "Yüksek ödül iyi seçim midir?",
+      "Is a large prize a good bet?"
+    ],
+    "outcome": [
+      "İki seçeneğin beklenen parasal değerini karşılaştırır ve risk tercihini ayırır.",
+      "Compare two expected payoffs and distinguish risk preference from expected value."
+    ],
+    "concepts": [
+      {
+        "id": "CE0898",
+        "name": [
+          "Belirsizlik altında seçim",
+          "Choice under uncertainty"
+        ],
+        "jel": "D81"
+      },
+      {
+        "id": "CE0245",
+        "name": [
+          "Beklenen değer",
+          "Expected value"
+        ],
+        "jel": "C10"
+      }
+    ],
+    "songs": [
+      {
+        "id": "MU056",
+        "song": "The Gambler",
+        "artist": "Kenny Rogers",
+        "concept": "CE0898"
+      }
+    ]
+  },
+  {
+    "week": 6,
+    "title": [
+      "Sözleşme davranışı nasıl değiştirir?",
+      "How do contracts change behaviour?"
+    ],
+    "outcome": [
+      "Bir prim kuralının amaçlanan etkisini ve ölçülmeyen kaliteye etkisini öngörür.",
+      "Predict how a bonus affects both its target and unmeasured quality."
+    ],
+    "concepts": [
+      {
+        "id": "CE1671",
+        "name": [
+          "Sözleşme",
+          "Contract"
+        ],
+        "jel": "D86"
+      }
+    ],
+    "songs": [
+      {
+        "id": "MU023",
+        "song": "Everything Counts (In Larger Amounts)",
+        "artist": "Depeche Mode",
+        "concept": "CE1671"
+      }
+    ]
+  },
+  {
+    "week": 7,
+    "title": [
+      "Ara sınav • Festival ekonomisi",
+      "Midterm • Festival economics"
+    ],
+    "outcome": [
+      "Yeni bir vakada maliyet, piyasa ve risk hesabını gerekçelendirir.",
+      "Justify cost, market and risk calculations in an unfamiliar case."
+    ],
+    "concepts": [
+      {
+        "id": "CE0003",
+        "name": [
+          "Fırsat maliyeti",
+          "Opportunity cost"
+        ],
+        "jel": "D01"
+      },
+      {
+        "id": "CE0546",
+        "name": [
+          "Talep",
+          "Demand"
+        ],
+        "jel": "D11"
+      },
+      {
+        "id": "CE1849",
+        "name": [
+          "Vergi",
+          "Tax"
+        ],
+        "jel": "H20"
+      },
+      {
+        "id": "CE0245",
+        "name": [
+          "Beklenen değer",
+          "Expected value"
+        ],
+        "jel": "C10"
+      }
+    ],
+    "songs": []
+  },
+  {
+    "week": 8,
+    "title": [
+      "Ücret artınca alım gücü artar mı?",
+      "Does a raise buy more?"
+    ],
+    "outcome": [
+      "Ücreti fiyat endeksiyle düzeltir ve saatlik ücretle toplam kazancı ayırır.",
+      "Deflate wages and distinguish hourly pay from total earnings."
+    ],
+    "concepts": [
+      {
+        "id": "CE0438",
+        "name": [
+          "Nominal ücret",
+          "Nominal wage rate"
+        ],
+        "jel": "J31"
+      },
+      {
+        "id": "CE0439",
+        "name": [
+          "Reel ücret",
+          "Real wage rate"
+        ],
+        "jel": "J31"
+      }
+    ],
+    "songs": [
+      {
+        "id": "MU007",
+        "song": "Everyday Normal guy",
+        "artist": "Jon Lajoie",
+        "concept": "CE0438"
+      }
+    ]
+  },
+  {
+    "week": 9,
+    "title": [
+      "Kim iş arıyor?",
+      "Who is looking for work?"
+    ],
+    "outcome": [
+      "Verilen ölçütlerle kişileri sınıflandırıp işsizlik oranının paydasını savunur.",
+      "Classify people under stated rules and justify the unemployment rate denominator."
+    ],
+    "concepts": [
+      {
+        "id": "CE1398",
+        "name": [
+          "İş arama",
+          "Job search"
+        ],
+        "jel": "J64"
+      },
+      {
+        "id": "CE0051",
+        "name": [
+          "Emek piyasası",
+          "Labor market"
+        ],
+        "jel": "J01"
+      }
+    ],
+    "songs": [
+      {
+        "id": "MU042",
+        "song": "Born in the U.S.A.",
+        "artist": "Bruce Springsteen",
+        "concept": "CE1398"
+      }
+    ]
+  },
+  {
+    "week": 10,
+    "title": [
+      "Ücret farkı neyi kanıtlar?",
+      "What does a wage gap establish?"
+    ],
+    "outcome": [
+      "Ham farkı hesaplar ve ayrımcılık hipotezini sınayacak karşılaştırma önerir.",
+      "Compute a raw gap and propose a comparison to test for discrimination."
+    ],
+    "concepts": [
+      {
+        "id": "CE0660",
+        "name": [
+          "Ayrımcılık",
+          "Discrimination"
+        ],
+        "jel": "J71"
+      },
+      {
+        "id": "CE0512",
+        "name": [
+          "Korelasyon",
+          "Correlation"
+        ],
+        "jel": "C10"
+      },
+      {
+        "id": "CE0544",
+        "name": [
+          "Nedensellik",
+          "Causality"
+        ],
+        "jel": "C18"
+      }
+    ],
+    "songs": [
+      {
+        "id": "MU033",
+        "song": "Changes",
+        "artist": "2Pac, Talent",
+        "concept": "CE0660"
+      },
+      {
+        "id": "MU036",
+        "song": "Balance Ton Quoi",
+        "artist": "Angèle",
+        "concept": "CE0660"
+      }
+    ]
+  },
+  {
+    "week": 11,
+    "title": [
+      "Bakım emeğini nasıl değerleriz?",
+      "How can we value care work?"
+    ],
+    "outcome": [
+      "İkame ve fırsat maliyetiyle iki tahmin üretip neden toplanmayacaklarını açıklar.",
+      "Estimate replacement and opportunity costs and explain why they cannot be added."
+    ],
+    "concepts": [
+      {
+        "id": "CE1763",
+        "name": [
+          "Ücretsiz çalışma",
+          "Unpaid work"
+        ],
+        "jel": "J22"
+      },
+      {
+        "id": "CE0003",
+        "name": [
+          "Fırsat maliyeti",
+          "Opportunity cost"
+        ],
+        "jel": "D01"
+      }
+    ],
+    "songs": [
+      {
+        "id": "MU037",
+        "song": "labour",
+        "artist": "Paris Paloma",
+        "concept": "CE1763"
+      }
+    ]
+  },
+  {
+    "week": 12,
+    "title": [
+      "İthalattan kim kazanır?",
+      "Who benefits from imports?"
+    ],
+    "outcome": [
+      "Birim maliyetlerden fırsat maliyetini çıkarır ve dağılım etkisini tartışır.",
+      "Derive opportunity costs from unit inputs and discuss distributional effects."
+    ],
+    "concepts": [
+      {
+        "id": "CE0589",
+        "name": [
+          "İthalat",
+          "Imports"
+        ],
+        "jel": "F10"
+      },
+      {
+        "id": "CE0037",
+        "name": [
+          "Karşılaştırmalı üstünlük",
+          "Comparative advantage"
+        ],
+        "jel": "F11"
+      }
+    ],
+    "songs": [
+      {
+        "id": "MU061",
+        "song": "Union Sundown",
+        "artist": "Bob Dylan",
+        "concept": "CE0589"
+      }
+    ]
+  },
+  {
+    "week": 13,
+    "title": [
+      "Trafikte kimin zamanını harcıyoruz?",
+      "Whose time do we spend in traffic?"
+    ],
+    "outcome": [
+      "Ek yolculuğun özel ve dışsal zaman maliyetlerini ayırıp sosyal maliyeti hesaplar.",
+      "Separate private and external delay and calculate marginal social cost."
+    ],
+    "concepts": [
+      {
+        "id": "CE2477",
+        "name": [
+          "Trafik sıkışıklığı",
+          "Traffic congestion"
+        ],
+        "jel": "R41"
+      },
+      {
+        "id": "CE0192",
+        "name": [
+          "Dışsallık",
+          "Externality"
+        ],
+        "jel": "D62"
+      }
+    ],
+    "songs": [
+      {
+        "id": "MU079",
+        "song": "Beautiful Day",
+        "artist": "U2",
+        "concept": "CE2477"
+      }
+    ]
+  },
+  {
+    "week": 14,
+    "title": [
+      "Final • Hangi kanıt fikrinizi değiştirir?",
+      "Final • What evidence would change your mind?"
+    ],
+    "outcome": [
+      "Bir film ve şarkıdaki ortak iddiayı veriyle sınar ve karşı açıklamayı savunur.",
+      "Test a claim shared by a film and song with data and defend a rival explanation."
+    ],
+    "concepts": [
+      {
+        "id": "CE0512",
+        "name": [
+          "Korelasyon",
+          "Correlation"
+        ],
+        "jel": "C10"
+      },
+      {
+        "id": "CE0544",
+        "name": [
+          "Nedensellik",
+          "Causality"
+        ],
+        "jel": "C18"
+      }
+    ],
+    "songs": []
+  }
+]
