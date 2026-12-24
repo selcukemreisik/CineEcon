@@ -120,7 +120,7 @@ Time the potato peeling in the kitchen from the start to the end of the task.
 
 These are alternative valuations. One task cannot represent the entire day.
 
-[Context source](https://www.criterion.com/current/posts/1215-a-matter-of-time-jeanne-dielman-23-quai-du-commerce-1080-bruxelles)
+[Context source](https://www.bfi.org.uk/lists/10-great-films-about-cooking)
 
 ## 12 · American Factory (2019)
 

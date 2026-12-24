@@ -120,7 +120,7 @@ Mutfakta patates soyma eyleminin başlangıcıyla bitişi arasındaki zamanı ö
 
 İki farklı değerleme yöntemi vardır. Bir sahneyi bütün günün zaman bütçesine genellemeyin.
 
-[Bağlam kaynağı](https://www.criterion.com/current/posts/1215-a-matter-of-time-jeanne-dielman-23-quai-du-commerce-1080-bruxelles)
+[Bağlam kaynağı](https://www.bfi.org.uk/lists/10-great-films-about-cooking)
 
 ## 12 · American Factory (2019)
 

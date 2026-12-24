@@ -30,6 +30,8 @@ Miktarlar 4, 3, 2, 2, 1. Basamaklı talep ve dikey arz. İki bilet için 80 < P 
 
 ## 4 · Vergiyi kim taşır?
 
+Rekabetçi piyasa ve sabit diğer koşullar altında ilk örnek talebin, ikinci örnek arzın görece daha az esnek olmasıyla uyumludur. Fiyatlardan tek başına kesin esneklik hesaplanamaz.
+
 Sahne piyasa fiyatlarını vermiyor. Satış vergisi uygulaması ayrı bir varsayımsal vakadır.
 
 Net 92, yükler 12 ve 8 yani %60 ve %40. İkinci halde net 85, yükler 5 ve 15 yani %25 ve %75. Diğer koşullar sabitken daha az esnek taraf daha fazla yük taşır.

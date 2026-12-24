@@ -30,6 +30,8 @@ Quantities 4, 3, 2, 2, 1. Step demand and vertical supply. Two seats require 80 
 
 ## 4 · Who bears a tax?
 
+In a competitive market with other conditions fixed, the first case suggests relatively less elastic demand and the second relatively less elastic supply. Prices alone do not identify exact elasticities.
+
 No market prices are shown. A sales tax is a separate hypothetical case.
 
 Net 92, burdens 12 and 8 or 60% and 40%. Then net 85, burdens 5 and 15 or 25% and 75%. Other things equal the less elastic side bears more.
