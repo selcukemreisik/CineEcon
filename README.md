@@ -2,6 +2,10 @@
 
 [Ders denetimi / Course review · 1.1](REVIEW.md)
 
+**1.2** · Arama sonuçlarını veya tüm haftaları A4 olarak yazdırabilirsiniz. Öğretmen çözümleri baskıda gizlenir. Tek haftayı paylaşmak için başlığı açıp adresi kopyalayın.
+
+Print filtered results or all weeks on A4. Instructor solutions are hidden in print. Open a week and copy the address to share it.
+
 ## Sinema ve Müzikle İktisadi Düşünme
 
 CineEcon, film sahneleri ve şarkılar üzerinden iktisat öğretimini destekleyen ücretsiz bir eğitim projesidir. İktisadi kavramlara göre düzenlenen bir eğitim kütüphanesi ve ön koşulsuz, 14 haftalık bir üniversite seçmelisi geliştiriyoruz.
