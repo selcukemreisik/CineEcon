@@ -1,5 +1,7 @@
 # CineEcon
 
+[**Open the English course**](https://selcukemreisik.github.io/CineEcon/en.html) · [Sources and credits](SOURCES.md) · [CC BY 4.0](RIGHTS.md) · [Contribute](CONTRIBUTING.md)
+
 [Ders denetimi / Course review · 1.1](REVIEW.md)
 
 **1.2** · Arama sonuçlarını veya tüm haftaları A4 olarak yazdırabilirsiniz. Öğretmen çözümleri baskıda gizlenir. Tek haftayı paylaşmak için başlığı açıp adresi kopyalayın.

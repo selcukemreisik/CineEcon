@@ -1,5 +1,9 @@
 # CineEcon • Economic Reasoning through Film and Music
 
+[CineEcon](https://github.com/selcukemreisik/CineEcon) · Original teaching material licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Third-party works remain with their respective rights holders. [Sources and credits](https://github.com/selcukemreisik/CineEcon/blob/main/SOURCES.md).
+
+Reading credit · Greenlaw, S. A., Shapiro, D., & MacDonald, D. (senior contributing authors). (2022). [Principles of Economics 3e](https://openstax.org/details/books/principles-economics-3e). OpenStax, Rice University. Digital ISBN 978-1-951693-63-3.
+
 Undergraduate elective open to all majors • No prerequisites • 14 weeks • Three 50-minute periods per week
 
 ## Purpose
@@ -23,6 +27,8 @@ Estimated workload of 125 hours includes 35 in class including exams and present
 Identify the best forgone option among three feasible choices.
 
 CE0003 Opportunity cost
+
+English supplement · [Brad Paisley — I’m Gonna Miss Her](https://econ.video/2017/10/23/brad-paisley-im-gonna-miss-her/) · J. Wooten, Economics Media Library (2017)
 
 
 
@@ -127,5 +133,3 @@ MU079 Beautiful Day — U2
 Test a claim shared by a film and song with data and defend a rival explanation.
 
 CE0512 Correlation · CE0544 Causality
-
-

@@ -1,5 +1,9 @@
 # CineEcon • Film library v1.0
 
+[CineEcon](https://github.com/selcukemreisik/CineEcon) · Original teaching material licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Third-party works remain with their respective rights holders. [Sources and credits](https://github.com/selcukemreisik/CineEcon/blob/main/SOURCES.md).
+
+Reading credit · Greenlaw, S. A., Shapiro, D., & MacDonald, D. (senior contributing authors). (2022). [Principles of Economics 3e](https://openstax.org/details/books/principles-economics-3e). OpenStax, Rice University. Digital ISBN 978-1-951693-63-3.
+
 Scene cues use published accounts. Exact times have not been verified against a release. Sources describe the scene or film context. Questions and notes are original teaching proposals. Preview the scene or use the written prompt. Films are not included. Week 7 is an independent test and week 14 uses student selections.
 
 ## 1 · Ferris Bueller’s Day Off (1986)
@@ -12,7 +16,7 @@ Use the opening decision to skip school. Pause before the day’s adventures.
 
 Count only the best feasible alternative. The viewer cannot know his ranking.
 
-[Context source](https://econ.video/2023/09/26/ferris-buellers-day-off/)
+John Hughes (dir., 1986). Ferris Bueller’s Day Off. [Wooten, J. (2023-09-26). Ferris Bueller’s Day Off – Skipping Class. Economics Media Library](https://econ.video/2023/09/26/ferris-buellers-day-off/).
 
 ## 2 · The Bourne Identity (2002)
 
@@ -24,7 +28,7 @@ Start at the request for a ride and stop at the cash offer.
 
 The driver must want something the passenger can offer. A cash fare is not direct barter.
 
-[Context source](https://econ.video/2017/10/09/the-bourne-identity-i-need-a-ride/)
+Doug Liman (dir., 2002). The Bourne Identity. [Wooten, J. (2017-10-09). The Bourne Identity — I Need a Ride. Economics Media Library](https://econ.video/2017/10/09/the-bourne-identity-i-need-a-ride/).
 
 ## 3 · North by Northwest (1959)
 
@@ -36,7 +40,7 @@ Follow Thornhill looking for a way out of the auction until he disrupts bidding.
 
 An escape motive distorts bids. Use independent willingness-to-pay data for the exercise.
 
-[Context source](https://americanfilm.afi.com/issue/2012/7/conservatory)
+Alfred Hitchcock (dir., 1959). North by Northwest. [American Film Institute (2012, July). Hitchcock’s Stifled Sneeze. American Film. Alfred Hitchcock’s AFI Conservatory master class, 3 February 1970](https://americanfilm.afi.com/issue/2012/7/conservatory).
 
 ## 4 · Robin Hood (1973)
 
@@ -48,7 +52,7 @@ Stop as Hiss comments on the poor while Prince John admires tax receipts.
 
 No market prices are shown. A sales tax is a separate hypothetical case.
 
-[Context source](https://clip.cafe/robin-hood-1973/taxes-taxes/)
+Wolfgang Reitherman (dir., 1973). Robin Hood. [Clip.Cafe (n.d.). Robin Hood scene entry](https://clip.cafe/robin-hood-1973/taxes-taxes/).
 
 ## 5 · The Hunger Games (2012)
 
@@ -60,7 +64,7 @@ Pause when Gale tells Katniss how many entries he has in the draw.
 
 For one uniform draw from N eligible entries the chance is 42/N. N is unknown. Coercion matters here.
 
-[Context source](https://clip.cafe/the-hunger-games-2012/how-many-times-is-your-name-in-todayforty-twoguess-the-odds-arent-exactly-in-my-favor/)
+Gary Ross (dir., 2012). The Hunger Games. [Clip.Cafe (n.d.). The Hunger Games scene entry](https://clip.cafe/the-hunger-games-2012/how-many-times-is-your-name-in-todayforty-twoguess-the-odds-arent-exactly-in-my-favor/).
 
 ## 6 · Office Space (1999)
 
@@ -72,7 +76,7 @@ Use Peter’s interview with the consultants. Pause after he describes fear of d
 
 Speed could rise at the expense of unmeasured quality. One employee’s report cannot establish the effect.
 
-[Context source](https://econ.video/2018/03/15/office-space-incentives-efficiency-wages/)
+Mike Judge (dir., 1999). Office Space. [Wooten, J. (2018-03-15). Office Space — Incentives & Efficiency Wages. Economics Media Library](https://econ.video/2018/03/15/office-space-incentives-efficiency-wages/).
 
 ## 8 · The Grapes of Wrath (1940)
 
@@ -84,7 +88,7 @@ At the ranch entrance, follow the exchange about peach picking until the family 
 
 We need the piece rate, output, hours and local prices. The payroll exercise is fictional.
 
-[Context source](https://clip.cafe/the-grapes-of-wrath-1940/blowlng-whistle/)
+John Ford (dir., 1940). The Grapes of Wrath. [Clip.Cafe (n.d.). The Grapes of Wrath scene entry](https://clip.cafe/the-grapes-of-wrath-1940/blowlng-whistle/).
 
 ## 9 · Adventureland (2009)
 
@@ -96,7 +100,7 @@ Pause when the family funding discussion establishes the need for a summer job.
 
 Check applications, availability and current employment separately.
 
-[Context source](https://econ.video/2023/09/26/adventureland-summer-jobs/)
+Greg Mottola (dir., 2009). Adventureland. [Wooten, J. (2023-09-26). Adventureland – Summer Jobs. Economics Media Library](https://econ.video/2023/09/26/adventureland-summer-jobs/).
 
 ## 10 · Battle of the Sexes (2017)
 
@@ -108,7 +112,7 @@ Follow the prize dispute through the argument about attracting male players.
 
 Compare minimum payments needed for participation and comparable revenue contributions. A gap alone cannot identify a cause.
 
-[Context source](https://econ.video/2018/03/10/battle-of-the-sexes-the-press-release/)
+Jonathan Dayton and Valerie Faris (dir., 2017). Battle of the Sexes. [Wooten, J. (2018-03-10). Battle of the Sexes — The Press Release. Economics Media Library](https://econ.video/2018/03/10/battle-of-the-sexes-the-press-release/).
 
 ## 11 · Jeanne Dielman, 23, quai du Commerce, 1080 Bruxelles (1975)
 
@@ -120,7 +124,7 @@ Time the potato peeling in the kitchen from the start to the end of the task.
 
 These are alternative valuations. One task cannot represent the entire day.
 
-[Context source](https://www.bfi.org.uk/lists/10-great-films-about-cooking)
+Chantal Akerman (dir., 1975). Jeanne Dielman, 23, quai du Commerce, 1080 Bruxelles. [Guthrie, G. (2024, February 8). 10 great films about cooking. British Film Institute](https://www.bfi.org.uk/lists/10-great-films-about-cooking).
 
 ## 12 · American Factory (2019)
 
@@ -132,7 +136,7 @@ Pause as the opening establishes glass production at the former GM plant.
 
 Distinguish domestic production from foreign ownership. Construct a cross-border purchase for the import comparison.
 
-[Context source](https://isthmus.com/arts/movies/american-factory-gm-dayton-ohio-fuyao-group/)
+Steven Bognar and Julia Reichert (dir., 2019). American Factory. [Capellaro, C. (2019, August 29). Local stories, global consequences. Isthmus](https://isthmus.com/arts/movies/american-factory-gm-dayton-ohio-fuyao-group/).
 
 ## 13 · La La Land (2016)
 
@@ -144,4 +148,4 @@ Freeze the opening freeway queue when traffic is stationary, before the dance.
 
 Compare the same traffic with and without that car. The image cannot identify its marginal effect.
 
-[Context source](https://www.latimes.com/entertainment/movies/moviesnow/la-et-mn-la-la-land-panel-20161211-story.html)
+Damien Chazelle (dir., 2016). La La Land. [Easter, M. (2016, December 11). La La Land’s creative team goes behind the scenes of the Ryan Gosling, Emma Stone musical. Los Angeles Times](https://www.latimes.com/entertainment/movies/moviesnow/la-et-mn-la-la-land-panel-20161211-story.html).
