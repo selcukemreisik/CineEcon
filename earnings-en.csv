@@ -1,0 +1,5 @@
+period,hourly_usd,weekly_hours,cpi_u_1982_84_100,release_date,table,source
+2022-12,32.92,34.4,298.990,2024-01-11,A-1,https://www.bls.gov/news.release/archives/realer_01112024.htm
+2023-10,34.00,34.3,307.619,2024-01-11,A-1,https://www.bls.gov/news.release/archives/realer_01112024.htm
+2023-11,34.12,34.4,307.917,2024-01-11,A-1,https://www.bls.gov/news.release/archives/realer_01112024.htm
+2023-12,34.27,34.3,308.850,2024-01-11,A-1,https://www.bls.gov/news.release/archives/realer_01112024.htm

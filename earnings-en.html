@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Does a raise buy more? · CineEcon data lab</title>
+<style>
+*{box-sizing:border-box}body{max-width:890px;margin:auto;padding:4vw;background:#faf8f1;color:#152e30;font:17px/1.6 system-ui}a{color:#006259}h1,h2{font:normal 32px/1.1 Georgia}h1{font-size:clamp(38px,7vw,68px);margin:24px 0}small,footer{font-size:14px}nav{display:flex;justify-content:space-between;flex-wrap:wrap}table{width:100%;border-collapse:collapse;font-size:clamp(13px,2vw,17px);font-variant-numeric:tabular-nums}td,th{text-align:right;border-bottom:1px solid #adc0b8;padding:9px 2px}th:first-child,td:first-child{text-align:left}button,select{color:inherit;font:inherit;border:1px solid #37635e;border-radius:5px;background:white;padding:7px;cursor:pointer}button{background:#124543;color:white}input{width:100%;accent-color:#006259}section{padding:clamp(14px,3vw,30px);background:white;border-top:4px solid #124543;margin-top:24px}section h2{margin-top:0}.track{height:14px;position:relative;background:#ebede9;margin:7px 0 15px}.track:after{content:'';position:absolute;left:50%;height:100%;border-left:1px solid #152e30}.bar{position:absolute;height:100%}.row{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}.note{color:#455b59;font-size:15px}footer{margin-top:32px;border-top:1px solid #adc0b8;padding-top:18px}summary{cursor:pointer;font-weight:bold}@media print{section,table{break-inside:avoid}button,nav{display:none}body{font-size:11pt}}
+</style></head><body>
+<nav><a href="en.html#w8">← CineEcon · Week 8</a><a href="earnings-en.csv" download>Download source data ↓</a></nav>
+<h1>Does a raise buy more?</h1>
+<p>In November 2023, average hourly pay was $34.12. A month later it reached $34.27. Would a household relying on a week’s earnings have more to spend after inflation?</p>
+<p><strong>Before calculating</strong> · Predict the direction of both hourly and weekly purchasing power. Name one piece of evidence missing from the ranch scene in <em>The Grapes of Wrath</em> or the narrator’s account in <em>Everyday Normal Guy</em>. The US figures below are a separate case.</p>
+<table><caption>US private nonfarm payrolls · All employees · Seasonally adjusted</caption>
+<thead><tr><th>Month</th><th>USD/hour</th><th>Hours/week</th><th>CPI-U</th></tr></thead>
+<tbody>
+<tr><td>Dec 2022</td><td>32.92</td><td>34.4</td><td>298.990</td></tr>
+<tr><td>Oct 2023</td><td>34.00</td><td>34.3</td><td>307.619</td></tr>
+<tr><td>Nov 2023</td><td>34.12</td><td>34.4</td><td>307.917</td></tr>
+<tr><td>Dec 2023</td><td>34.27</td><td>34.3</td><td>308.850</td></tr>
+</tbody></table>
+<p class="note">Source · US Bureau of Labor Statistics, <a href="https://www.bls.gov/news.release/archives/realer_01112024.htm">Real Earnings, December 2023, Table A-1</a>, released 11 January 2024. CPI-U base 1982–84 = 100. Selected months only. November and December 2023 were preliminary in this release.</p>
+<section>
+<h2>Change the working week</h2>
+<label>Compare December 2023 with <select id="base"><option value="2">November 2023</option><option value="1">October 2023</option><option value="0">December 2022</option></select></label>
+<p><label for="hours">December 2023 hours per week · <strong id="hoursValue"></strong></label>
+<input type="range" id="hours" min="33" max="36" step="0.01" value="34.30"></p>
+<button id="reset">Restore observed hours</button>
+<p id="status"></p>
+<div id="chart" aria-live="polite"></div>
+<small>Percentage change from the comparison month. The centre line is zero. Each side spans 8 percentage points.</small>
+<p>Hold December pay and prices fixed. Find the shortest week, to the nearest hundredth of an hour rounded up, that preserves the earlier week’s buying power.</p>
+<details><summary>Check the calculation</summary>
+<p>Real hourly pay = hourly pay × 100 ÷ CPI-U. Real weekly earnings = real hourly pay × weekly hours. Growth = 100 × (new value ÷ earlier value − 1).</p>
+<p id="threshold"></p>
+<p>Use unrounded intermediate results. Estimates from the displayed inputs can differ slightly from BLS changes based on more precise data. Never subtract published rounded growth rates to claim an exact result.</p></details>
+</section>
+<h2>Make a defensible claim</h2>
+<ol><li>Restore observed hours. Plot the two real changes for November to December and for December to December. Label both time windows.</li><li>Write a 100-word caption with your result, source, unit, a competing explanation and one limitation. Could a change in who works alter the average?</li><li>Swap charts. Reproduce your partner’s result from the CSV. Mark one claim that would require individual payroll records.</li></ol>
+<p><strong>Practice only</strong> · Give feedback on correct units, reproducibility, interpretation of hours and limits of inference. Use one comment per dimension. This exercise prepares you for the final project and adds no marks.</p>
+<footer>Original activity by <a href="en.html#w8">CineEcon</a> · <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Data credited above. Film directed by John Ford (1940). Song performed by Jon Lajoie, suggested by Furkan. <a href="https://github.com/selcukemreisik/CineEcon/blob/main/SOURCES.md">Full credits</a>.</footer>
+<script>
+const el=id=>document.getElementById(id);
+const data=Array.from(document.querySelectorAll('tbody tr'),row=>Array.from(row.cells).slice(1).map(cell=>Number(cell.textContent)));
+function update(){
+ const [a,b,c]=data[Number(el('base').value)], [w,h,p]=data[3], hours=Number(el('hours').value);
+ const ratio=w*c/(a*p);
+ el('hoursValue').textContent=hours.toFixed(2);
+ el('status').textContent=hours===h?'Observed hours · Estimates from published inputs':'Hypothetical hours · Pay and prices unchanged';
+ el('chart').replaceChildren();
+ for(const [name,r] of [['Nominal hourly pay',w/a],['Real hourly pay',ratio],['Real weekly earnings',ratio*hours/b]]){
+ const v=100*(r-1),line=document.createElement('div');
+ line.innerHTML='<div class="row"><span>'+name+'</span><strong>'+(v>0?'+':'')+v.toFixed(3)+'%</strong></div><div class="track"><div class="bar"></div></div>';
+ const bar=line.querySelector('.bar');
+ bar.style.width=Math.abs(v)*6.25+'%';bar.style.left=(50+Math.min(v,0)*6.25)+'%';bar.style.background=v<0?'#a83c21':'#006259';
+ el('chart').append(line);
+ }
+ el('threshold').textContent='Earlier weekly hours ÷ real hourly pay ratio = '+(b/ratio).toFixed(4)+' hours. The first slider setting that preserves buying power is '+(Math.ceil(b/ratio*100)/100).toFixed(2)+' hours.';
+}
+el('base').onchange=el('hours').oninput=update;
+el('reset').onclick=()=>{el('hours').value=data[3][1];update()};
+update();
+</script></body></html>

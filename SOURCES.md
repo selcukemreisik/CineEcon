@@ -73,6 +73,8 @@ Greenlaw, Shapiro & MacDonald (2022), § 2.1, 3.1, 5.3, 16.2.
 
 ## Week 8
 
+US Bureau of Labor Statistics (2024, January 11). [Real Earnings, December 2023](https://www.bls.gov/news.release/archives/realer_01112024.htm), Table A-1. The [lab](https://selcukemreisik.github.io/CineEcon/earnings-en.html) uses December 2022 and October–December 2023. CineEcon selected and reshaped hourly pay, weekly hours and CPI-U for the CSV. Scenario calculations are our own. The separate payroll exercise remains fictional.
+
 Greenlaw, Shapiro & MacDonald (2022), § 19.2, 22.1.
 
 John Ford (dir., 1940). The Grapes of Wrath. [Clip.Cafe (n.d.). The Grapes of Wrath scene entry](https://clip.cafe/the-grapes-of-wrath-1940/blowlng-whistle/).
