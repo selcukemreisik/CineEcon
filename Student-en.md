@@ -4,7 +4,7 @@
 
 Reading credit · Greenlaw, S. A., Shapiro, D., & MacDonald, D. (senior contributing authors). (2022). [Principles of Economics 3e](https://openstax.org/details/books/principles-economics-3e). OpenStax, Rice University. Digital ISBN 978-1-951693-63-3.
 
-Data are simulated. Preview each concept in the assigned chapter. Predict alone, show calculations in pairs and answer the exit question individually. If media are unavailable use the scene notes and written case. Separate assumptions from observations.
+Core cases use simulated data. The Week 8 lab uses published US data. Preview each concept in the assigned chapter. Predict alone, show calculations in pairs and answer the exit question individually. If media are unavailable use the scene notes and written case. Separate assumptions from observations.
 
 ## Submissions
 
@@ -135,6 +135,8 @@ Public practice exam. Show steps and units. Calculators are allowed. The exit ta
 **Exit** · After submission vary one boundary to check your answer.
 
 ## 8 · Does a raise buy more?
+
+[Week 8 data lab](https://selcukemreisik.github.io/CineEcon/earnings-en.html) · Test the simulated result against observed changes in US earnings.
 
 Deflate wages and distinguish hourly pay from total earnings.
 

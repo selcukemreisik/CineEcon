@@ -1,5 +1,7 @@
 # CineEcon
 
+[Interactive lab · Does a raise buy more?](https://selcukemreisik.github.io/CineEcon/earnings-en.html) · [BLS data extract](earnings-en.csv)
+
 [**Open the English course**](https://selcukemreisik.github.io/CineEcon/en.html) · [Sources and credits](SOURCES.md) · [CC BY 4.0](RIGHTS.md) · [Contribute](CONTRIBUTING.md)
 
 [Ders denetimi / Course review · 1.1](REVIEW.md)

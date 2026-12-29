@@ -78,6 +78,8 @@ Valid output falls from 95 to 92. Errors rise from 5% to 20%. Reward independent
 
 ## 8 · Does a raise buy more?
 
+Data lab · Allow 5 minutes for predictions, 10 for pairs to vary hours, 10 for chart replication and 5 for discussion. November to December gives about +0.136% real hourly and −0.155% real weekly. At 34.36 hours the weekly change first turns positive on the slider. December to December gives +0.777% and +0.484%. Ask students to explain why the comparison window matters. Accept BLS published rates with explicit attribution. Challenge any claim about a particular worker based on payroll averages.
+
 We need the piece rate, output, hours and local prices. The payroll exercise is fictional.
 
 Real hourly pay is 120/1.25 = 96, down 4%. Weekly real earnings rise from 3000 to 3360, up 12%. Hours explain the difference.
